@@ -8,7 +8,7 @@ POSTGRES_HOST = "localhost"
 POSTGRES_PORT = "5432"
 POSTGRES_DATABASE = "fastapi_db"
 
-DATABASE_URL = "postgresql+psycopg2://postgres:postgres@localhost:5432/fastapi_db"
+DATABASE_URL = "postgresql://postgres:postgres@db:5432/fastapi_db"
 
 # Connection
 
